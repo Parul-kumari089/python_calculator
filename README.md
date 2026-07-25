@@ -113,8 +113,7 @@ Result = 30.0
 
 **Parul Kumari**
 
-* GitHub: https://github.com/your-username
-* LinkedIn: https://linkedin.com/in/your-profile
+* GitHub: https://github.com/Parul-kumari089
 
 
 
